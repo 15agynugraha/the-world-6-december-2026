@@ -1,4 +1,5 @@
 // "The World — Sunday 6 December 2026": one-day world news front page.
+// Drawn entirely in code for make.fun bounty news-image-20261206 (news-image daily).
 // Draws a 1024x1024 PNG entirely in code (Node 22, standard library only).
 // No network, deterministic: two runs write byte-identical files.
 
